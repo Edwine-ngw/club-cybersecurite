@@ -1,4 +1,6 @@
 # Activités
 - Initiation à Git et GitHub
 - Sensibilisation au phishing
-- Atel^Cr sur les sauvegardes
+- Atelier sur les sauvegardes
+# Contact
+Pour rejoindre le club : club@example.com
